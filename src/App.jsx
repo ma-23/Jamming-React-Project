@@ -32,13 +32,13 @@ function App() {
 
   return (
     <>
-        <header>
+        <header className ="d-flex justify-content-center bg-success text-light">
           <h1 className='display-1'>Jamming</h1>
         </header>
-        <main>
+        <main className='container-fluid  min-vh-100 bg-color'>
 
           <SearchBar/>
-          <section>
+          <section className='row  justify-content-between'>
 
             <SearchResult track={tracks} isSearch={true} add_to_playlist={add_to_playlist}/>
             <PlayList isSearch = {false} handlePlayListName={handlePlayListName} playListName= {playListName} playList={playListTrack}/>

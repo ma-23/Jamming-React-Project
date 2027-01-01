@@ -14,11 +14,11 @@ const handleSearchChange = (event)=>{
 
 
     return (
-        <section>
-            <form>
+        <section className="row   py-5 justify-content-center align-items-center">
+            <form className="col-12 col-md-8 d-flex gap-2 justify-content-center">
         
-                <input name = "search_term" id = "search_term" type = "text" value={searchTerm} onChange={handleSearchChange}/>
-                <button className="btn btn-outline-secondary" type ="submit">Enter search term</button>
+                <input classname = "input-control "name = "search_term" id = "search_term" type = "text" value={searchTerm} onChange={handleSearchChange}/>
+                <button className="btn btn-outline-success" type ="submit">Enter search term</button>
 
             </form>
         
